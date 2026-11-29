@@ -136,14 +136,13 @@ def main():
             sqSelected = ()
             playerClicks = []
 
-        if not gameOver and not humanTurn:
-            AIMove = SmartMoveFinder.findBestMove(gs, validMoves)
+         if not gameOver and not humanTurn:
+            AIMove = SmartMoveFinder.findBestMoveMinMax(gs, validMoves)
             if AIMove is None:
                 AIMove = SmartMoveFinder.findRandomMove(validMoves)
-            if AIMove is not None:
-                gs.makeMove(AIMove)
-                moveMade = True
-                shouldAnimate = True
+            gs.makeMove(AIMove)
+            moveMade = True
+            shouldAnimate = True
 
         if moveMade:
             if shouldAnimate and getattr(gs, "moveLog", None):
