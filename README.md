@@ -1,4 +1,4 @@
-A playable 2D chess game and custom move-generation engine built from scratch in Python and Pygame with zero external chess libraries. Everything runs on custom board state management, turn tracking, and piece move logic—checkmate doesn't work yet, along with a few other advanced chess rules still in progress.
+A playable 2D chess game and custom move-generation engine built from scratch in Python and Pygame with zero external chess libraries. Everything runs on custom board state management, turn tracking, and piece move logic—checkmate  works now, along with a few other advanced chess rules like en passat AI nearly finished um menu hasn't been added.
 Prerequisites
 
     Python 3.x installed on your computer
