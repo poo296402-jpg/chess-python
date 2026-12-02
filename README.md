@@ -22,19 +22,19 @@ HTML
 
 HTML
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-23 160056" src="https://github.com/user-attachments/assets/52be92a0-f17d-4a9d-afdb-9edac62c44eb" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/bd3fc7ab-007c-4913-a9a6-3f5beb649362" />
 
-    Open the chess folder and verify ChessMain.py, ChessEngine.py, and images/ are present:
-
-HTML
-
-<img width="996" height="967" alt="Screenshot 2026-11-23 160529" src="https://github.com/user-attachments/assets/b1a757c5-e5d7-4457-8b8f-b43e47a55ceb" />
-
-    Double-click ChessMain.py (or run python ChessMain.py from the folder in cmd) to launch the board:
+    Open the chess folder and verify ChessMain.py, ChessEngine.py,ChessMain.exe and images/ are present:
 
 HTML
 
-<img width="1917" height="1078" alt="Screenshot 2026-11-23 160401" src="https://github.com/user-attachments/assets/e89654d3-6199-48f9-952a-a19bbcb4eb8a" />
+
+    Double-click ChessMain.exe (or run python ChessMain.py from the folder in cmd) to launch the board:
+
+HTML
+
+<img width="938" height="1077" alt="image" src="https://github.com/user-attachments/assets/d364e49e-cb40-42e4-a97b-09884c28b9c0" />
+
 
 Controls
 
